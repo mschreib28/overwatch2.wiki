@@ -1,4 +1,6 @@
 Overwatch 2 Counters
+Credit: https://www.rockpapershotgun.com/overwatch-2-counters
+
 ![overwatch-2-counters-chart-4k](https://github.com/mschreib28/overwatch2/assets/3138795/458a9f2b-7bf7-41a5-8523-3b041e406eb6)
 
 
